@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,300..900;1,300..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-espresso: #3E2723;
+  --color-espresso-800: #291a18;
+  --color-sage: #8FBC8F;
+  --color-sage-600: #749d74;
+  --color-sage-50: #f0f7f0;
+  --color-beige: #F5F5DC;
+  --color-beige-dark: #e6e6cd;
+
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Lora", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+body {
+  @apply bg-beige text-espresso font-serif antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-sans;
+}
